@@ -1,8 +1,10 @@
 import type { LandmarkZone, QualityPreset, QualitySpec } from './types';
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 export const ASSET_URLS = {
-  forest: '/models/pine-forest-clearing.glb',
-  trex: '/models/tyrannosaurus_rex__animated.glb',
+  forest: `${BASE_URL}models/pine-forest-clearing.glb`,
+  trex: `${BASE_URL}models/tyrannosaurus_rex__animated.glb`,
 } as const;
 
 /** Real-world world dimensions (meters) */
